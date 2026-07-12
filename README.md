@@ -4,7 +4,7 @@ A simple console-based Bank Management System built in Java to demonstrate core 
 
 ## About the Project
 
-This project simulates basic banking operations — creating a customer account, depositing money, withdrawing money, checking balance, and viewing account details — through a menu-driven console application.
+This project simulates basic banking operations creating a customer account, depositing money, withdrawing money, checking balance, and viewing account details through a menu-driven console application.
 
 ## OOP Concepts Demonstrated
 
@@ -73,4 +73,4 @@ Account successfully created!
 ## Tech Stack
 
 - **Language:** Java
-- **Concepts Used:** OOP (Classes, Objects, Encapsulation, Inheritance), Java Scanner for user input
+- **Concepts Used:** OOP (Classes, Objects, Encapsulation, Inheritance)
